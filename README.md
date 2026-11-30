@@ -13,10 +13,20 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**62 rules** and **44 advisories**, newest first.
+**70 rules** and **46 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-11-30 | CVE-2026-138417 | Tenda AX9 router runs a command stored in the MAC-filter type setting (no login) | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-138417.md) |
+| 2026-11-30 | CVE-2026-138361 | D-Link R18 router stack buffer overflow in the DHMAPI "API-AUTH" session check | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-138361.md) |
+| 2026-11-30 | CVE-2026-138280 | Tenda FH1201 router skips the login check for any URL containing "login.asp" | Sigma, Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-138280.md) |
+| 2026-11-30 | CVE-2026-138227 | D-Link R95 router runs a command hidden in the time-zone setting (no login) | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-138227.md) |
+| 2026-11-30 | CVE-2026-138226 | D-Link R95 router runs a command hidden in the secure-DNS server address (no login) | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-138226.md) |
+| 2026-11-29 | CVE-2026-138201 | D-Link DIR-629 router runs a command hidden in the NTP time-server setting | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-138201.md) |
+| 2026-11-29 | CVE-2026-138199 | D-Link DIR-629 router runs a command hidden in the DHCP "domain" setting | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-138199.md) |
+| 2026-11-29 | CVE-2026-138165 | D-Link R15 router runs a command hidden in an uploaded file's name (/flupl/nodered, no password) | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-138165.md) |
+| 2026-11-29 | CVE-2026-138090 | Tenda AC10U router's factory-test service runs commands sent in a UDP packet (no login while the admin password is empty) | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-138090.md) |
+| 2026-11-29 | CVE-2026-138082 | Tenda AC10U factory-test service command injection (second CVE record for CVE-2026-138090) | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-138082.md) |
 | 2026-11-28 | CVE-2026-138005 | TRENDnet TEW-751DR router runs commands from the UPnP "CALLBACK" header (no login) | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-138005.md) |
 | 2026-11-28 | CVE-2026-138004 | TRENDnet TEW-751DR and TEW-733GR routers run commands from the soap.cgi "service" value (no login) | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-138004.md) |
 | 2026-11-28 | CVE-2026-136716 | Drupal core installer still allows site takeover on sites in unusual install states | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-136716.md) |

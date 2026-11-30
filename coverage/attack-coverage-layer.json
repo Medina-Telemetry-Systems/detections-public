@@ -13,7 +13,7 @@
       "#1f4e79"
     ],
     "minValue": 1,
-    "maxValue": 66
+    "maxValue": 75
   },
   "techniques": [
     {
@@ -181,10 +181,10 @@
     },
     {
       "techniqueID": "T1190",
-      "score": 66,
+      "score": 75,
       "enabled": true,
       "showSubtechniques": false,
-      "comment": "66 rule file(s): CVE-2026-102895, CVE-2026-104998, CVE-2026-106125, CVE-2026-114516, CVE-2026-116779, CVE-2026-118066, CVE-2026-119077, CVE-2026-120705, CVE-2026-123957, CVE-2026-123958, CVE-2026-123966, CVE-2026-124010, CVE-2026-124014, CVE-2026-124057, CVE-2026-124058, CVE-2026-124580, CVE-2026-125294, CVE-2026-126768, CVE-2026-126984, CVE-2026-127275, CVE-2026-129171, CVE-2026-129243, CVE-2026-129250, CVE-2026-129351, CVE-2026-129353, CVE-2026-129448, CVE-2026-129449, CVE-2026-129450, CVE-2026-129451, CVE-2026-130071, CVE-2026-130072, CVE-2026-130583, CVE-2026-130856, CVE-2026-131914, CVE-2026-132165, CVE-2026-133275, CVE-2026-133469, CVE-2026-133680, CVE-2026-133968, CVE-2026-133993, CVE-2026-134882, CVE-2026-135429, CVE-2026-136549, CVE-2026-136553, CVE-2026-137481, CVE-2026-138004, CVE-2026-138005, CVE-2026-20320, CVE-2026-61680, CVE-2026-63079, CVE-2026-67449, CVE-2026-71495, CVE-2026-77367",
+      "comment": "75 rule file(s): CVE-2026-102895, CVE-2026-104998, CVE-2026-106125, CVE-2026-114516, CVE-2026-116779, CVE-2026-118066, CVE-2026-119077, CVE-2026-120705, CVE-2026-123957, CVE-2026-123958, CVE-2026-123966, CVE-2026-124010, CVE-2026-124014, CVE-2026-124057, CVE-2026-124058, CVE-2026-124580, CVE-2026-125294, CVE-2026-126768, CVE-2026-126984, CVE-2026-127275, CVE-2026-129171, CVE-2026-129243, CVE-2026-129250, CVE-2026-129351, CVE-2026-129353, CVE-2026-129448, CVE-2026-129449, CVE-2026-129450, CVE-2026-129451, CVE-2026-130071, CVE-2026-130072, CVE-2026-130583, CVE-2026-130856, CVE-2026-131914, CVE-2026-132165, CVE-2026-133275, CVE-2026-133469, CVE-2026-133680, CVE-2026-133968, CVE-2026-133993, CVE-2026-134882, CVE-2026-135429, CVE-2026-136549, CVE-2026-136553, CVE-2026-137481, CVE-2026-138004, CVE-2026-138005, CVE-2026-138090, CVE-2026-138165, CVE-2026-138199, CVE-2026-138201, CVE-2026-138226, CVE-2026-138227, CVE-2026-138280, CVE-2026-138417, CVE-2026-20320, CVE-2026-61680, CVE-2026-63079, CVE-2026-67449, CVE-2026-71495, CVE-2026-77367",
       "metadata": [
         {
           "name": "CVE-2026-102895",
@@ -261,6 +261,10 @@
         {
           "name": "CVE-2026-137481",
           "value": "Sigma: rules/sigma/cve-2026-137481-traefik-dot-segment-path-parameter.yml"
+        },
+        {
+          "name": "CVE-2026-138280",
+          "value": "Sigma: rules/sigma/cve-2026-138280-tenda-fh1201-login-asp-auth-bypass.yml"
         },
         {
           "name": "CVE-2026-77367",
@@ -429,6 +433,38 @@
         {
           "name": "CVE-2026-138005",
           "value": "Suricata: rules/suricata/cve-2026-138005-trendnet-gena-callback-cmdi.rules"
+        },
+        {
+          "name": "CVE-2026-138090",
+          "value": "Suricata: rules/suricata/cve-2026-138090-tenda-ac10u-ate-ifconfig-cmdi.rules"
+        },
+        {
+          "name": "CVE-2026-138165",
+          "value": "Suricata: rules/suricata/cve-2026-138165-dlink-r15-flupl-nodered-filename-cmdi.rules"
+        },
+        {
+          "name": "CVE-2026-138199",
+          "value": "Suricata: rules/suricata/cve-2026-138199-dlink-dir629-dhcps4-domain-cmdi.rules"
+        },
+        {
+          "name": "CVE-2026-138201",
+          "value": "Suricata: rules/suricata/cve-2026-138201-dlink-dir629-ntp-server-cmdi.rules"
+        },
+        {
+          "name": "CVE-2026-138226",
+          "value": "Suricata: rules/suricata/cve-2026-138226-dlink-r95-dhmapi-securedns-uri-cmdi.rules"
+        },
+        {
+          "name": "CVE-2026-138227",
+          "value": "Suricata: rules/suricata/cve-2026-138227-dlink-r95-dhmapi-settime-tzlocation-cmdi.rules"
+        },
+        {
+          "name": "CVE-2026-138280",
+          "value": "Suricata: rules/suricata/cve-2026-138280-tenda-fh1201-login-asp-auth-bypass.rules"
+        },
+        {
+          "name": "CVE-2026-138417",
+          "value": "Suricata: rules/suricata/cve-2026-138417-tenda-ax9-setmacfiltercfg-type-cmdi.rules"
         },
         {
           "name": "CVE-2026-20320",
