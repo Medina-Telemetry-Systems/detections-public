@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**70 rules** and **46 advisories**, newest first.
+**72 rules** and **49 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-01 | CVE-2026-61500 | Rejetto HFS predictable session key lets an attacker forge an admin login and run code | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-61500.md) |
+| 2026-12-01 | CVE-2026-140042 | WAVLINK WL-WN530BE1-A router crashes on an oversized device name | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-140042.md) |
+| 2026-12-01 | CVE-2026-137180 | Breeze RMM agent runs script parameter values as code | Advisory | CVSS 3.1: 9.9 Critical | advisory | [advisory](advisories/cve-2026-137180.md) |
+| 2026-12-01 | CVE-2026-125160 | TYPO3 CMS form upload error reveals where uploaded files are stored | Advisory | CVSS 3.1: 5.3 Medium | advisory | [advisory](advisories/cve-2026-125160.md) |
+| 2026-12-01 | CVE-2023-54425 | Kedacom streaming media server lets anyone upload a web shell through a path traversal | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2023-54425.md) |
 | 2026-11-30 | CVE-2026-138417 | Tenda AX9 router runs a command stored in the MAC-filter type setting (no login) | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-138417.md) |
 | 2026-11-30 | CVE-2026-138361 | D-Link R18 router stack buffer overflow in the DHMAPI "API-AUTH" session check | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-138361.md) |
 | 2026-11-30 | CVE-2026-138280 | Tenda FH1201 router skips the login check for any URL containing "login.asp" | Sigma, Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-138280.md) |
