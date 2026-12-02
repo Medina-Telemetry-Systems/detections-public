@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**72 rules** and **49 advisories**, newest first.
+**74 rules** and **52 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-02 | CVE-2026-49929 | Android hotspot memory corruption in Wi-Fi 7 multi-link association | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-49929.md) |
+| 2026-12-02 | CVE-2026-142005 | Wren:AM legacy pages turn an attacker-supplied Java object into code (no login) | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-142005.md) |
+| 2026-12-02 | CVE-2026-140348 | PraisonAI web app runs AI agents for anyone, skipping its token check | Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-140348.md) |
+| 2026-12-02 | CVE-2026-136666 | WTW-NEKO pet camera has built-in administrator credentials | Advisory | CVSS 3.1: not yet scored | advisory | [advisory](advisories/cve-2026-136666.md) |
+| 2026-12-02 | CVE-2026-108044 | Weidmueller u-link VPN-Client routing service lets anyone change the Windows routing table | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-108044.md) |
 | 2026-12-01 | CVE-2026-61500 | Rejetto HFS predictable session key lets an attacker forge an admin login and run code | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-61500.md) |
 | 2026-12-01 | CVE-2026-140042 | WAVLINK WL-WN530BE1-A router crashes on an oversized device name | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-140042.md) |
 | 2026-12-01 | CVE-2026-137180 | Breeze RMM agent runs script parameter values as code | Advisory | CVSS 3.1: 9.9 Critical | advisory | [advisory](advisories/cve-2026-137180.md) |
