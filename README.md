@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**74 rules** and **52 advisories**, newest first.
+**78 rules** and **53 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-03 | CVE-2026-142709 | TRENDnet TEW-821DAP configuration-backup password runs shell commands | Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-142709.md) |
+| 2026-12-03 | CVE-2026-142708 | TRENDnet TEW-821DAP captive-portal image upload runs commands hidden in the file name | Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-142708.md) |
+| 2026-12-03 | CVE-2026-142488 | weborf WebDAV COPY/MOVE writes files outside the shared folder (no login) | Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-142488.md) |
+| 2026-12-03 | CVE-2026-141455 | WP Event Aggregator lets anonymous visitors inject WordPress shortcodes | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-141455.md) |
+| 2026-12-03 | CVE-2026-126756 | Listdom WordPress plugin lets anonymous visitors run code through a stored PHP object | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-126756.md) |
 | 2026-12-02 | CVE-2026-49929 | Android hotspot memory corruption in Wi-Fi 7 multi-link association | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-49929.md) |
 | 2026-12-02 | CVE-2026-142005 | Wren:AM legacy pages turn an attacker-supplied Java object into code (no login) | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-142005.md) |
 | 2026-12-02 | CVE-2026-140348 | PraisonAI web app runs AI agents for anyone, skipping its token check | Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-140348.md) |
