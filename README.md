@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**78 rules** and **53 advisories**, newest first.
+**82 rules** and **54 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-04 | CVE-2026-87887 | Acronis Backup add-ons for cPanel & WHM and Plesk leak sensitive data without a login | Advisory | CVSS 3.1: not yet scored | advisory | [advisory](advisories/cve-2026-87887.md) |
+| 2026-12-04 | CVE-2026-143966 | Nik Voice Ticketing AI (WordPress) lets anyone upload a PHP file as a "voice recording" | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-143966.md) |
+| 2026-12-04 | CVE-2026-143935 | Edimax BR-6208AC router runs commands hidden in the wireless "rootAPmac" setting | Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-143935.md) |
+| 2026-12-04 | CVE-2026-143883 | Edimax BR-6208AC router runs the "submit-url" form value as a shell command | Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-143883.md) |
+| 2026-12-04 | CVE-2026-137834 | Zimbra Classic web client runs script hidden in a calendar invite's "resource" address | Suricata | CVSS 3.1: 9.3 Critical | experimental | [card](cards/cve-2026-137834.md) |
 | 2026-12-03 | CVE-2026-142709 | TRENDnet TEW-821DAP configuration-backup password runs shell commands | Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-142709.md) |
 | 2026-12-03 | CVE-2026-142708 | TRENDnet TEW-821DAP captive-portal image upload runs commands hidden in the file name | Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-142708.md) |
 | 2026-12-03 | CVE-2026-142488 | weborf WebDAV COPY/MOVE writes files outside the shared folder (no login) | Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-142488.md) |
