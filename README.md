@@ -13,10 +13,14 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**82 rules** and **54 advisories**, newest first.
+**83 rules** and **57 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-05 | CVE-2026-80326 | PingIDM field-level access controls bypassed by copying managed objects | Advisory | CVSS 3.1: 8.8 High | advisory | [advisory](advisories/cve-2026-80326.md) |
+| 2026-12-05 | CVE-2026-80325 | PingIDM lets logged-in users run scripts on the server through policy validation | Advisory | CVSS 3.1: 9.9 Critical | advisory | [advisory](advisories/cve-2026-80325.md) |
+| 2026-12-05 | CVE-2026-144884 | D-Link DIR-505 SharePort web file service stack overflow gives root without a login | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-144884.md) |
+| 2026-12-05 | CVE-2026-139934 | Azure API Management Classic tier lets anyone run administrative and secrets operations | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-139934.md) |
 | 2026-12-04 | CVE-2026-87887 | Acronis Backup add-ons for cPanel & WHM and Plesk leak sensitive data without a login | Advisory | CVSS 3.1: not yet scored | advisory | [advisory](advisories/cve-2026-87887.md) |
 | 2026-12-04 | CVE-2026-143966 | Nik Voice Ticketing AI (WordPress) lets anyone upload a PHP file as a "voice recording" | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-143966.md) |
 | 2026-12-04 | CVE-2026-143935 | Edimax BR-6208AC router runs commands hidden in the wireless "rootAPmac" setting | Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-143935.md) |
