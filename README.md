@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**83 rules** and **57 advisories**, newest first.
+**86 rules** and **59 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-06 | CVE-2026-145672 | LiteLLM Enterprise proxy reads a local file named in a request and sends it out, no login needed | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-145672.md) |
+| 2026-12-06 | CVE-2026-145650 | pnpm v12 lets a malicious dependency write files anywhere through its version string | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-145650.md) |
+| 2026-12-06 | CVE-2026-144990 | TOTOLINK CA1200-PoE access point runs shell commands hidden in the clock-sync "hostTime" value | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-144990.md) |
+| 2026-12-06 | CVE-2026-144988 | TOTOLINK CA1200-PoE access point gives an admin session for any nonzero authCode, no password needed | Sigma, Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-144988.md) |
+| 2026-12-06 | CVE-2026-144937 | Tenda AC5 router stack overflow in the "ucloud" component | Advisory | CVSS 3.1: 9.9 Critical | advisory | [advisory](advisories/cve-2026-144937.md) |
 | 2026-12-05 | CVE-2026-80326 | PingIDM field-level access controls bypassed by copying managed objects | Advisory | CVSS 3.1: 8.8 High | advisory | [advisory](advisories/cve-2026-80326.md) |
 | 2026-12-05 | CVE-2026-80325 | PingIDM lets logged-in users run scripts on the server through policy validation | Advisory | CVSS 3.1: 9.9 Critical | advisory | [advisory](advisories/cve-2026-80325.md) |
 | 2026-12-05 | CVE-2026-144884 | D-Link DIR-505 SharePort web file service stack overflow gives root without a login | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-144884.md) |
