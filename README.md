@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**86 rules** and **59 advisories**, newest first.
+**91 rules** and **59 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-07 | CVE-2026-145883 | Tenda AC8 router stuck in a crash loop by an oversized Wi-Fi password | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-145883.md) |
+| 2026-12-07 | CVE-2026-145875 | TOTOLINK LR350 router runs commands hidden in the modem "imei" setting | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-145875.md) |
+| 2026-12-07 | CVE-2026-145831 | Tbed image host lets anyone delete server files through the upload file name | Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-145831.md) |
+| 2026-12-07 | CVE-2026-145770 | Edimax BR-6288ACL router runs commands hidden in the wireless "repeaterSSID" setting | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-145770.md) |
+| 2026-12-07 | CVE-2026-145767 | Edimax BR-6288ACL router runs the "submit-url" form value as a shell command | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-145767.md) |
 | 2026-12-06 | CVE-2026-145672 | LiteLLM Enterprise proxy reads a local file named in a request and sends it out, no login needed | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-145672.md) |
 | 2026-12-06 | CVE-2026-145650 | pnpm v12 lets a malicious dependency write files anywhere through its version string | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-145650.md) |
 | 2026-12-06 | CVE-2026-144990 | TOTOLINK CA1200-PoE access point runs shell commands hidden in the clock-sync "hostTime" value | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-144990.md) |
