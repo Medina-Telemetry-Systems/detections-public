@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**91 rules** and **59 advisories**, newest first.
+**95 rules** and **60 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-08 | CVE-2026-97388 | Sylius PayPal plugin sends the shop's PayPal token to any address in a fake refund webhook | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-97388.md) |
+| 2026-12-08 | CVE-2026-146731 | D-Link DCS-931L camera runs commands hidden in the setup wizard's "BonjourName" value | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-146731.md) |
+| 2026-12-08 | CVE-2026-146729 | D-Link DCS-931L/932L camera runs commands hidden in the wireless "APKey1" value | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-146729.md) |
+| 2026-12-08 | CVE-2026-146728 | D-Link DCS-931L camera runs commands hidden in the network page's "BonjourName" value | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-146728.md) |
+| 2026-12-08 | CVE-2026-145693 | Microsoft Exchange Server runs attacker script in Outlook on the web through a crafted email | Advisory | CVSS 3.1: 9.3 Critical | advisory | [advisory](advisories/cve-2026-145693.md) |
 | 2026-12-07 | CVE-2026-145883 | Tenda AC8 router stuck in a crash loop by an oversized Wi-Fi password | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-145883.md) |
 | 2026-12-07 | CVE-2026-145875 | TOTOLINK LR350 router runs commands hidden in the modem "imei" setting | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-145875.md) |
 | 2026-12-07 | CVE-2026-145831 | Tbed image host lets anyone delete server files through the upload file name | Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-145831.md) |
