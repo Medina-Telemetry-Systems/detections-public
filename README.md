@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**95 rules** and **60 advisories**, newest first.
+**100 rules** and **60 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-09 | CVE-2026-147579 | AIO Sandbox skips its API-key check when a request ends in ".json" | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-147579.md) |
+| 2026-12-09 | CVE-2026-147360 | Edimax BR-6208AC router overflows on an oversized download address ("url1") on its DNS-proxy page | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-147360.md) |
+| 2026-12-09 | CVE-2026-147359 | Edimax BR-6208AC router overflows on an oversized "Delete Selected" value on its DNS-proxy page | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-147359.md) |
+| 2026-12-09 | CVE-2026-147357 | Edimax BR-6478AC router overflows on an oversized Wi-Fi password in its wireless settings | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-147357.md) |
+| 2026-12-09 | CVE-2026-147356 | Edimax BR-6478AC router overflows on oversized IP-address fields in its internet settings | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-147356.md) |
 | 2026-12-08 | CVE-2026-97388 | Sylius PayPal plugin sends the shop's PayPal token to any address in a fake refund webhook | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-97388.md) |
 | 2026-12-08 | CVE-2026-146731 | D-Link DCS-931L camera runs commands hidden in the setup wizard's "BonjourName" value | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-146731.md) |
 | 2026-12-08 | CVE-2026-146729 | D-Link DCS-931L/932L camera runs commands hidden in the wireless "APKey1" value | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-146729.md) |
