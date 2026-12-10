@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**100 rules** and **60 advisories**, newest first.
+**101 rules** and **64 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-10 | CVE-2026-23871 | WhatsApp for Android revealed a phone's IP address through crafted ad-reply messages | Advisory | CVSS 3.1: 3.5 Low | advisory | [advisory](advisories/cve-2026-23871.md) |
+| 2026-12-10 | CVE-2026-145717 | F5 BIG-IP APM runs attacker code through its virtual desktop feature, no login needed | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-145717.md) |
+| 2026-12-10 | CVE-2026-144435 | F5 AI Guardrails and AI Red Team let an administrator reach internal web services | Advisory | CVSS 3.1: 6.5 Medium | advisory | [advisory](advisories/cve-2026-144435.md) |
+| 2026-12-10 | CVE-2026-142748 | "NemesIIS" lets one web request run code on IIS servers with ASP.NET | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-142748.md) |
+| 2026-12-10 | CVE-2026-131530 | Cisco Secure Email Gateway runs attacker commands as root from crafted email headers | Advisory | CVSS 3.1: 6.5 Medium | advisory | [advisory](advisories/cve-2026-131530.md) |
 | 2026-12-09 | CVE-2026-147579 | AIO Sandbox skips its API-key check when a request ends in ".json" | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-147579.md) |
 | 2026-12-09 | CVE-2026-147360 | Edimax BR-6208AC router overflows on an oversized download address ("url1") on its DNS-proxy page | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-147360.md) |
 | 2026-12-09 | CVE-2026-147359 | Edimax BR-6208AC router overflows on an oversized "Delete Selected" value on its DNS-proxy page | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-147359.md) |
