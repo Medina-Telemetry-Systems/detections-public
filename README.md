@@ -13,10 +13,16 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**101 rules** and **64 advisories**, newest first.
+**103 rules** and **68 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-11 | VSHELL | StormBamboo's DuiLib.dll loader, spread through a fake Lantern VPN download | YARA | Behavior rule (no CVSS) | experimental | [card](cards/malware-vshell.md) |
+| 2026-12-11 | CVE-2026-149307 | D-Link DIR-868L router runs attacker commands as root through its e-mail settings page | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-149307.md) |
+| 2026-12-11 | CVE-2026-147577 | Fortinet FortiManager and FortiAnalyzer let attackers run commands without logging in | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-147577.md) |
+| 2026-12-11 | CVE-2026-136858 | JetBrains TeamCity lets attackers take over build agents without a login | Advisory | CVSS 3.1: 9.1 Critical | advisory | [advisory](advisories/cve-2026-136858.md) |
+| 2026-12-11 | CVE-2026-105519 | Microsoft IIS path flaw lets attackers bypass application access rules, fixed in an emergency update | Advisory | CVSS 3.1: 8.1 High | advisory | [advisory](advisories/cve-2026-105519.md) |
+| 2026-12-11 | CVE-2026-0342 | Palo Alto PAN-OS firewalls can be crashed, or made to send internal requests, with a crafted SAML login | Advisory | CVSS 3.1: 7.5 High | advisory | [advisory](advisories/cve-2026-0342.md) |
 | 2026-12-10 | CVE-2026-23871 | WhatsApp for Android revealed a phone's IP address through crafted ad-reply messages | Advisory | CVSS 3.1: 3.5 Low | advisory | [advisory](advisories/cve-2026-23871.md) |
 | 2026-12-10 | CVE-2026-145717 | F5 BIG-IP APM runs attacker code through its virtual desktop feature, no login needed | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-145717.md) |
 | 2026-12-10 | CVE-2026-144435 | F5 AI Guardrails and AI Red Team let an administrator reach internal web services | Advisory | CVSS 3.1: 6.5 Medium | advisory | [advisory](advisories/cve-2026-144435.md) |
