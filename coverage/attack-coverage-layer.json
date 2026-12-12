@@ -13,7 +13,7 @@
       "#1f4e79"
     ],
     "minValue": 1,
-    "maxValue": 111
+    "maxValue": 117
   },
   "techniques": [
     {
@@ -61,23 +61,35 @@
     },
     {
       "techniqueID": "T1059.004",
-      "score": 1,
+      "score": 4,
       "enabled": true,
       "showSubtechniques": true,
-      "comment": "1 rule file(s): CVE-2026-124010",
+      "comment": "4 rule file(s): CVE-2026-124010, CVE-2026-137009, CVE-2026-84976",
       "metadata": [
         {
           "name": "CVE-2026-124010",
           "value": "Sigma: rules/sigma/cve-2026-124010-xweb-evo-xwconsole-cgi-sh-param.yml"
+        },
+        {
+          "name": "CVE-2026-137009",
+          "value": "Sigma: rules/sigma/cve-2026-137009-hestiacp-restic-restore-quote-injection.yml"
+        },
+        {
+          "name": "CVE-2026-84976",
+          "value": "Sigma: rules/sigma/cve-2026-84976-hestiacp-web-terminal-root-shell.yml"
+        },
+        {
+          "name": "CVE-2026-137009",
+          "value": "Suricata: rules/suricata/cve-2026-137009-hestiacp-restic-restore-quote-injection.rules"
         }
       ]
     },
     {
       "techniqueID": "T1068",
-      "score": 2,
+      "score": 4,
       "enabled": true,
       "showSubtechniques": false,
-      "comment": "2 rule file(s): CVE-2026-123039, INC Ransom",
+      "comment": "4 rule file(s): CVE-2026-123039, CVE-2026-137009, CVE-2026-84976, INC Ransom",
       "metadata": [
         {
           "name": "INC Ransom",
@@ -86,6 +98,14 @@
         {
           "name": "CVE-2026-123039",
           "value": "Sigma: rules/sigma/cve-2026-123039-checkpoint-dynamiccli-unwrapped-command.yml"
+        },
+        {
+          "name": "CVE-2026-137009",
+          "value": "Sigma: rules/sigma/cve-2026-137009-hestiacp-restic-restore-quote-injection.yml"
+        },
+        {
+          "name": "CVE-2026-84976",
+          "value": "Sigma: rules/sigma/cve-2026-84976-hestiacp-web-terminal-root-shell.yml"
         }
       ]
     },
@@ -181,10 +201,10 @@
     },
     {
       "techniqueID": "T1190",
-      "score": 111,
+      "score": 117,
       "enabled": true,
       "showSubtechniques": false,
-      "comment": "111 rule file(s): CVE-2023-54425, CVE-2026-102895, CVE-2026-104998, CVE-2026-106125, CVE-2026-114516, CVE-2026-116779, CVE-2026-118066, CVE-2026-119077, CVE-2026-120705, CVE-2026-123957, CVE-2026-123958, CVE-2026-123966, CVE-2026-124010, CVE-2026-124014, CVE-2026-124057, CVE-2026-124058, CVE-2026-124580, CVE-2026-125294, CVE-2026-126768, CVE-2026-126984, CVE-2026-127275, CVE-2026-129171, CVE-2026-129243, CVE-2026-129250, CVE-2026-129351, CVE-2026-129353, CVE-2026-129448, CVE-2026-129449, CVE-2026-129450, CVE-2026-129451, CVE-2026-130071, CVE-2026-130072, CVE-2026-130583, CVE-2026-130856, CVE-2026-131914, CVE-2026-132165, CVE-2026-133275, CVE-2026-133469, CVE-2026-133680, CVE-2026-133968, CVE-2026-133993, CVE-2026-134882, CVE-2026-135429, CVE-2026-136549, CVE-2026-136553, CVE-2026-137481, CVE-2026-138004, CVE-2026-138005, CVE-2026-138090, CVE-2026-138165, CVE-2026-138199, CVE-2026-138201, CVE-2026-138226, CVE-2026-138227, CVE-2026-138280, CVE-2026-138417, CVE-2026-140042, CVE-2026-140348, CVE-2026-141455, CVE-2026-142005, CVE-2026-142488, CVE-2026-142708, CVE-2026-142709, CVE-2026-142748, CVE-2026-143883, CVE-2026-143935, CVE-2026-143966, CVE-2026-144884, CVE-2026-144988, CVE-2026-144990, CVE-2026-145672, CVE-2026-145767, CVE-2026-145770, CVE-2026-145831, CVE-2026-145875, CVE-2026-145883, CVE-2026-146728, CVE-2026-146729, CVE-2026-146731, CVE-2026-147356, CVE-2026-147357, CVE-2026-147359, CVE-2026-147360, CVE-2026-147579, CVE-2026-149307, CVE-2026-20320, CVE-2026-61680, CVE-2026-63079, CVE-2026-67449, CVE-2026-71495, CVE-2026-77367, CVE-2026-97388",
+      "comment": "117 rule file(s): CVE-2023-54425, CVE-2026-102348, CVE-2026-102895, CVE-2026-104998, CVE-2026-105519, CVE-2026-106125, CVE-2026-114516, CVE-2026-116779, CVE-2026-118066, CVE-2026-119077, CVE-2026-120705, CVE-2026-123957, CVE-2026-123958, CVE-2026-123966, CVE-2026-124010, CVE-2026-124014, CVE-2026-124057, CVE-2026-124058, CVE-2026-124580, CVE-2026-125294, CVE-2026-126768, CVE-2026-126984, CVE-2026-127275, CVE-2026-129171, CVE-2026-129243, CVE-2026-129250, CVE-2026-129351, CVE-2026-129353, CVE-2026-129448, CVE-2026-129449, CVE-2026-129450, CVE-2026-129451, CVE-2026-130071, CVE-2026-130072, CVE-2026-130583, CVE-2026-130856, CVE-2026-131914, CVE-2026-132165, CVE-2026-133275, CVE-2026-133469, CVE-2026-133680, CVE-2026-133968, CVE-2026-133993, CVE-2026-134882, CVE-2026-135429, CVE-2026-136549, CVE-2026-136553, CVE-2026-137481, CVE-2026-138004, CVE-2026-138005, CVE-2026-138090, CVE-2026-138165, CVE-2026-138199, CVE-2026-138201, CVE-2026-138226, CVE-2026-138227, CVE-2026-138280, CVE-2026-138417, CVE-2026-140042, CVE-2026-140097, CVE-2026-140348, CVE-2026-141455, CVE-2026-142005, CVE-2026-142488, CVE-2026-142708, CVE-2026-142709, CVE-2026-142748, CVE-2026-143883, CVE-2026-143935, CVE-2026-143966, CVE-2026-144884, CVE-2026-144988, CVE-2026-144990, CVE-2026-145672, CVE-2026-145767, CVE-2026-145770, CVE-2026-145831, CVE-2026-145875, CVE-2026-145883, CVE-2026-146728, CVE-2026-146729, CVE-2026-146731, CVE-2026-147356, CVE-2026-147357, CVE-2026-147359, CVE-2026-147360, CVE-2026-147579, CVE-2026-149307, CVE-2026-20320, CVE-2026-61680, CVE-2026-63079, CVE-2026-67449, CVE-2026-71495, CVE-2026-77367, CVE-2026-84976, CVE-2026-86037, CVE-2026-97388",
       "metadata": [
         {
           "name": "CVE-2023-54425",
@@ -271,6 +291,10 @@
           "value": "Sigma: rules/sigma/cve-2026-138280-tenda-fh1201-login-asp-auth-bypass.yml"
         },
         {
+          "name": "CVE-2026-140097",
+          "value": "Sigma: rules/sigma/cve-2026-140097-vite-virtual-module-id-injection.yml"
+        },
+        {
           "name": "CVE-2026-142005",
           "value": "Sigma: rules/sigma/cve-2026-142005-wrenam-jato-clientsession-deserialization.yml"
         },
@@ -295,8 +319,16 @@
           "value": "Suricata: rules/suricata/cve-2023-54425-kedacom-upload-fcgi-uploaddir-traversal.rules"
         },
         {
+          "name": "CVE-2026-102348",
+          "value": "Suricata: rules/suricata/cve-2026-102348-nextcrm-rossum-annotation-url-ssrf.rules"
+        },
+        {
           "name": "CVE-2026-102895",
           "value": "Suricata: rules/suricata/cve-2026-102895-gpustack-real-ip-loopback-auth-bypass.rules"
+        },
+        {
+          "name": "CVE-2026-105519",
+          "value": "Suricata: rules/suricata/cve-2026-105519-iis-cookieless-path-equivalence.rules"
         },
         {
           "name": "CVE-2026-106125",
@@ -495,6 +527,10 @@
           "value": "Suricata: rules/suricata/cve-2026-140042-wavlink-wn530be1a-protocol-csp-device-name-overflow.rules"
         },
         {
+          "name": "CVE-2026-140097",
+          "value": "Suricata: rules/suricata/cve-2026-140097-vite-virtual-module-id-injection.rules"
+        },
+        {
           "name": "CVE-2026-140348",
           "value": "Suricata: rules/suricata/cve-2026-140348-praisonai-unprefixed-run-no-auth.rules"
         },
@@ -625,6 +661,14 @@
         {
           "name": "CVE-2026-71495",
           "value": "Suricata: rules/suricata/cve-2026-71495-wanderer-trail-download-ssrf.rules"
+        },
+        {
+          "name": "CVE-2026-84976",
+          "value": "Suricata: rules/suricata/cve-2026-84976-hestiacp-session-header-user-marker.rules"
+        },
+        {
+          "name": "CVE-2026-86037",
+          "value": "Suricata: rules/suricata/cve-2026-86037-receipt-wrangler-attachment-filename-traversal.rules"
         },
         {
           "name": "CVE-2026-97388",

@@ -13,15 +13,20 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**103 rules** and **68 advisories**, newest first.
+**109 rules** and **67 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-12 | CVE-2026-86037 | Receipt Wrangler writes email attachments wherever their file name points (no login) | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-86037.md) |
+| 2026-12-12 | CVE-2026-84976 | HestiaCP web terminal gives a root shell to anyone who sends a crafted header (no login) | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-84976.md) |
+| 2026-12-12 | CVE-2026-140097 | Vite dev server runs attacker code through unescaped virtual-module names (no login) | Sigma, Suricata | CVSS 3.1: not yet scored | experimental | [card](cards/cve-2026-140097.md) |
+| 2026-12-12 | CVE-2026-137009 | HestiaCP lets any panel user run commands as root through the backup-restore scheduler | Sigma, Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-137009.md) |
+| 2026-12-12 | CVE-2026-102348 | NextCRM sends its Rossum API token to any address a logged-in user chooses | Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-102348.md) |
 | 2026-12-11 | VSHELL | StormBamboo's DuiLib.dll loader, spread through a fake Lantern VPN download | YARA | Behavior rule (no CVSS) | experimental | [card](cards/malware-vshell.md) |
 | 2026-12-11 | CVE-2026-149307 | D-Link DIR-868L router runs attacker commands as root through its e-mail settings page | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-149307.md) |
 | 2026-12-11 | CVE-2026-147577 | Fortinet FortiManager and FortiAnalyzer let attackers run commands without logging in | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-147577.md) |
 | 2026-12-11 | CVE-2026-136858 | JetBrains TeamCity lets attackers take over build agents without a login | Advisory | CVSS 3.1: 9.1 Critical | advisory | [advisory](advisories/cve-2026-136858.md) |
-| 2026-12-11 | CVE-2026-105519 | Microsoft IIS path flaw lets attackers bypass application access rules, fixed in an emergency update | Advisory | CVSS 3.1: 8.1 High | advisory | [advisory](advisories/cve-2026-105519.md) |
+| 2026-12-11 | CVE-2026-105519 | Microsoft IIS path flaw lets attackers bypass application access rules | Suricata | CVSS 3.1: 8.1 High | experimental | [card](cards/cve-2026-105519.md) |
 | 2026-12-11 | CVE-2026-0342 | Palo Alto PAN-OS firewalls can be crashed, or made to send internal requests, with a crafted SAML login | Advisory | CVSS 3.1: 7.5 High | advisory | [advisory](advisories/cve-2026-0342.md) |
 | 2026-12-10 | CVE-2026-23871 | WhatsApp for Android revealed a phone's IP address through crafted ad-reply messages | Advisory | CVSS 3.1: 3.5 Low | advisory | [advisory](advisories/cve-2026-23871.md) |
 | 2026-12-10 | CVE-2026-145717 | F5 BIG-IP APM runs attacker code through its virtual desktop feature, no login needed | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-145717.md) |
