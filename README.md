@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**112 rules** and **69 advisories**, newest first.
+**116 rules** and **70 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-14 | CVE-2026-151118 | TRENDnet TEW-635BRM router runs attacker commands as root through UPnP port-mapping requests, no login needed | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-151118.md) |
+| 2026-12-14 | CVE-2026-151117 | TRENDnet TEW-635BRM router's ping and VPN pages run attacker commands as root | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-151117.md) |
+| 2026-12-14 | CVE-2026-151106 | BlackVue K970X Plus dashcam log page overflows, and can be hijacked, through one long web request | Sigma, Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-151106.md) |
+| 2026-12-14 | CVE-2026-151073 | End-of-life D-Link DIR-820LW router runs attacker commands as root, no login needed | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-151073.md) |
+| 2026-12-14 | CVE-2026-150724 | D-Link E15 range extender runs attacker commands as root through its NTP server setting | Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-150724.md) |
 | 2026-12-13 | CVE-2026-150684 | Incus lets restricted remote clients reach its internal SQL endpoint during startup and take over the server | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-150684.md) |
 | 2026-12-13 | CVE-2026-150458 | BlackVue K970X Plus dashcam crashes, and can be hijacked, through one over-long web request | Sigma, Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-150458.md) |
 | 2026-12-13 | CVE-2026-150454 | NASA Core Flight System's lab telemetry app accepts commands shorter than they should be | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-150454.md) |
