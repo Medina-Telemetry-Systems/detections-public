@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**109 rules** and **67 advisories**, newest first.
+**112 rules** and **69 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-13 | CVE-2026-150684 | Incus lets restricted remote clients reach its internal SQL endpoint during startup and take over the server | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-150684.md) |
+| 2026-12-13 | CVE-2026-150458 | BlackVue K970X Plus dashcam crashes, and can be hijacked, through one over-long web request | Sigma, Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-150458.md) |
+| 2026-12-13 | CVE-2026-150454 | NASA Core Flight System's lab telemetry app accepts commands shorter than they should be | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-150454.md) |
+| 2026-12-13 | CVE-2026-150428 | ADSLR HV MB4P lets an admin run system commands through the firmware upload | Advisory | CVSS 3.1: 9.1 Critical | advisory | [advisory](advisories/cve-2026-150428.md) |
+| 2026-12-13 | CVE-2026-150421 | WAVLINK WL-WN570HA1-B and WL-WN570HA2 hand out an admin token without a password | Sigma, Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-150421.md) |
 | 2026-12-12 | CVE-2026-86037 | Receipt Wrangler writes email attachments wherever their file name points (no login) | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-86037.md) |
 | 2026-12-12 | CVE-2026-84976 | HestiaCP web terminal gives a root shell to anyone who sends a crafted header (no login) | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-84976.md) |
 | 2026-12-12 | CVE-2026-140097 | Vite dev server runs attacker code through unescaped virtual-module names (no login) | Sigma, Suricata | CVSS 3.1: not yet scored | experimental | [card](cards/cve-2026-140097.md) |
