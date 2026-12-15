@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**116 rules** and **70 advisories**, newest first.
+**121 rules** and **70 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-15 | CVE-2026-151616 | D-Link DIR-651 lets the read-only "user" account replace the admin password | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-151616.md) |
+| 2026-12-15 | CVE-2026-151342 | D-Link DIR-600L router runs commands hidden in a rogue DHCP server's domain name | Suricata | CVSS 3.1: 9.6 Critical | experimental | [card](cards/cve-2026-151342.md) |
+| 2026-12-15 | CVE-2026-151302 | Tenda W18E router's web server runs a shell command hidden in the logoUrl setting | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-151302.md) |
+| 2026-12-15 | CVE-2026-151156 | Ruijie Reyee discovery service runs a shell command hidden in one UDP packet | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-151156.md) |
+| 2026-12-15 | CVE-2026-151115 | TRENDnet TEW-635BRM router's hidden vi_save action overwrites files as root | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-151115.md) |
 | 2026-12-14 | CVE-2026-151118 | TRENDnet TEW-635BRM router runs attacker commands as root through UPnP port-mapping requests, no login needed | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-151118.md) |
 | 2026-12-14 | CVE-2026-151117 | TRENDnet TEW-635BRM router's ping and VPN pages run attacker commands as root | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-151117.md) |
 | 2026-12-14 | CVE-2026-151106 | BlackVue K970X Plus dashcam log page overflows, and can be hijacked, through one long web request | Sigma, Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-151106.md) |
