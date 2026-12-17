@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**121 rules** and **70 advisories**, newest first.
+**125 rules** and **71 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-16 | CVE-2026-152603 | D-Link DIR-629 router runs shell commands hidden in a saved service name | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-152603.md) |
+| 2026-12-16 | CVE-2026-152163 | D-Link DIR-629 router runs shell commands hidden in UPnP discovery requests, no login needed | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-152163.md) |
+| 2026-12-16 | CVE-2026-152158 | Netis NC63 router's hidden web page turns on a root telnet server, no login needed | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-152158.md) |
+| 2026-12-16 | CVE-2026-142119 | ONLYOFFICE Workspace on Linux runs attacker commands from a forged login-page form, no login needed | Sigma | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-142119.md) |
+| 2026-12-16 | CVE-2026-123903 | VMware vCenter directory service lets attackers skip login and take over single sign-on | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-123903.md) |
 | 2026-12-15 | CVE-2026-151616 | D-Link DIR-651 lets the read-only "user" account replace the admin password | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-151616.md) |
 | 2026-12-15 | CVE-2026-151342 | D-Link DIR-600L router runs commands hidden in a rogue DHCP server's domain name | Suricata | CVSS 3.1: 9.6 Critical | experimental | [card](cards/cve-2026-151342.md) |
 | 2026-12-15 | CVE-2026-151302 | Tenda W18E router's web server runs a shell command hidden in the logoUrl setting | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-151302.md) |
