@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**126 rules** and **70 advisories**, newest first.
+**128 rules** and **73 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-17 | CVE-2026-142383 | Fortinet FortiWeb lets anyone run admin API requests through a path-traversal web address | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-142383.md) |
+| 2026-12-17 | CVE-2026-131524 | Cisco ASA and FTD VPN web server overflow lets anyone run code as root | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-131524.md) |
+| 2026-12-17 | CVE-2025-4123 | Grafana's /public/ path can be bent into a redirect that loads an attacker's plugin | Sigma, Suricata | CVSS 3.1: 7.6 High | experimental | [card](cards/cve-2025-4123.md) |
+| 2026-12-17 | CVE-2024-37152 | Argo CD shows its password-policy setting to anyone without a login | Advisory | CVSS 3.1: 5.3 Medium | advisory | [advisory](advisories/cve-2024-37152.md) |
+| 2026-12-17 | CVE-2022-0342 | Zyxel USG, ATP, VPN and NSG firewalls let anyone bypass the web login and get admin access | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2022-0342.md) |
 | 2026-12-16 | CVE-2026-152603 | D-Link DIR-629 router runs shell commands hidden in a saved service name | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-152603.md) |
 | 2026-12-16 | CVE-2026-152163 | D-Link DIR-629 router runs shell commands hidden in UPnP discovery requests, no login needed | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-152163.md) |
 | 2026-12-16 | CVE-2026-152158 | Netis NC63 router's hidden web page turns on a root telnet server, no login needed | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-152158.md) |
