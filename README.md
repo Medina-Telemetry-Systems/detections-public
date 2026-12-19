@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**128 rules** and **73 advisories**, newest first.
+**130 rules** and **76 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-18 | CVE-2026-154827 | Monoscope runs any SQL sent to its chart_data_shot page without a login | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-154827.md) |
+| 2026-12-18 | CVE-2026-154269 | Drupal core's JSON:API reveals restricted data to visitors who aren't logged in | Advisory | CVSS 3.1: 5.3 Medium | advisory | [advisory](advisories/cve-2026-154269.md) |
+| 2026-12-18 | CVE-2026-151754 | Barracuda Email Security Gateway runs commands hidden in its mail logs, no login needed | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-151754.md) |
+| 2026-12-18 | CVE-2026-133146 | PingAM lets someone register a username that matches a reserved identity and gain elevated access | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-133146.md) |
+| 2026-12-18 | CVE-2022-51036 | Landray OA runs Java code sent to its treexml.tmpl page without a login | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2022-51036.md) |
 | 2026-12-17 | CVE-2026-142383 | Fortinet FortiWeb lets anyone run admin API requests through a path-traversal web address | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-142383.md) |
 | 2026-12-17 | CVE-2026-131524 | Cisco ASA and FTD VPN web server overflow lets anyone run code as root | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-131524.md) |
 | 2026-12-17 | CVE-2025-4123 | Grafana's /public/ path can be bent into a redirect that loads an attacker's plugin | Sigma, Suricata | CVSS 3.1: 7.6 High | experimental | [card](cards/cve-2025-4123.md) |
