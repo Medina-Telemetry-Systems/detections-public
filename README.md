@@ -13,10 +13,16 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**130 rules** and **76 advisories**, newest first.
+**132 rules** and **79 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-19 | CVE-2026-155911 | LinkPi ENC1 video encoder runs commands as root through its relay.php page, no login needed | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-155911.md) |
+| 2026-12-19 | CVE-2026-152079 | Acronis Backup plugin for cPanel & WHM lets a local user run commands with higher privileges | Advisory | CVSS 3.1: not yet scored | advisory | [advisory](advisories/cve-2026-152079.md) |
+| 2026-12-19 | CVE-2026-152070 | Acronis Backup plugin for cPanel & WHM lets a local user gain higher privileges through log collection | Advisory | CVSS 3.1: not yet scored | advisory | [advisory](advisories/cve-2026-152070.md) |
+| 2026-12-19 | CVE-2026-146888 | Mitel MiCollab conferencing runs attacker commands without a login | Advisory | CVSS 3.1: 9.0 Critical | advisory | [advisory](advisories/cve-2026-146888.md) |
+| 2026-12-19 | CVE-2026-146868 | Mitel MiCollab and MiVoice Business let a logged-in user upload a file that runs as code | Advisory | CVSS 3.1: 9.9 Critical | advisory | [advisory](advisories/cve-2026-146868.md) |
+| 2026-12-19 | CVE-2026-133323 | Mitel MiCollab conferencing runs commands hidden in an uploaded file's name, no login needed | Sigma, Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-133323.md) |
 | 2026-12-18 | CVE-2026-154827 | Monoscope runs any SQL sent to its chart_data_shot page without a login | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-154827.md) |
 | 2026-12-18 | CVE-2026-154269 | Drupal core's JSON:API reveals restricted data to visitors who aren't logged in | Advisory | CVSS 3.1: 5.3 Medium | advisory | [advisory](advisories/cve-2026-154269.md) |
 | 2026-12-18 | CVE-2026-151754 | Barracuda Email Security Gateway runs commands hidden in its mail logs, no login needed | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-151754.md) |
@@ -163,7 +169,6 @@ for a reliable rule, we publish an advisory instead of guessing.
 | 2026-11-20 | CVE-2026-77367 | Daptin SQL injection through the sort parameter, no login needed | Sigma | CVSS 3.1: 9.4 Critical | experimental | [card](cards/cve-2026-77367.md) |
 | 2026-11-20 | CVE-2026-77312 | Flyto2 Core file-writing modules can write outside the sandbox (incomplete earlier fix) | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-77312.md) |
 | 2026-11-20 | CVE-2026-133493 | D-Link DIR-600L router command injection in the UPnP event handler | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-133493.md) |
-| 2026-11-20 | CVE-2026-133323 | Mitel MiCollab command injection without login in the conferencing component | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-133323.md) |
 | 2026-11-20 | CVE-2026-114516 | Etherpad lets anyone read server files through encoded backslashes in /static/ | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-114516.md) |
 | 2026-11-18 | CVE-2026-61680 | WeGIA lets anyone create charge (billing) records without logging in | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-61680.md) |
 | 2026-11-18 | CVE-2026-130856 | 53AIHub lets anyone re-run the installer and take over admin accounts | Sigma | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-130856.md) |
