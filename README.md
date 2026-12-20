@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**132 rules** and **79 advisories**, newest first.
+**134 rules** and **82 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-20 | CVE-2026-155294 | TOTOLINK X6000R router's login can be bypassed from the network | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-155294.md) |
+| 2026-12-20 | CVE-2026-155217 | Tenda HG9 and HG10 factory-test service runs encrypted commands from the network, no login needed | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-155217.md) |
+| 2026-12-20 | CVE-2026-155178 | DrayTek Vigor2960 memory overflow in the guest-list export file name | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-155178.md) |
+| 2026-12-20 | CVE-2026-155112 | Mitel MiCollab conferencing lets a logged-in user run commands | Advisory | CVSS 3.1: 8.8 High | advisory | [advisory](advisories/cve-2026-155112.md) |
+| 2026-12-20 | CVE-2026-146857 | Mitel MiCollab conferencing lets an administrator's login turn a database flaw into commands | Advisory | CVSS 3.1: 7.2 High | advisory | [advisory](advisories/cve-2026-146857.md) |
 | 2026-12-19 | CVE-2026-155911 | LinkPi ENC1 video encoder runs commands as root through its relay.php page, no login needed | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-155911.md) |
 | 2026-12-19 | CVE-2026-152079 | Acronis Backup plugin for cPanel & WHM lets a local user run commands with higher privileges | Advisory | CVSS 3.1: not yet scored | advisory | [advisory](advisories/cve-2026-152079.md) |
 | 2026-12-19 | CVE-2026-152070 | Acronis Backup plugin for cPanel & WHM lets a local user gain higher privileges through log collection | Advisory | CVSS 3.1: not yet scored | advisory | [advisory](advisories/cve-2026-152070.md) |
