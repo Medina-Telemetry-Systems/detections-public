@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**134 rules** and **82 advisories**, newest first.
+**137 rules** and **84 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-21 | CVE-2026-156216 | D-Link DAP-2310 access point runs any command placed in the "exeshell" web address parameter | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-156216.md) |
+| 2026-12-21 | CVE-2026-156212 | TOTOLINK A7100RU router's ping test overflows memory through a long "ip" value, no login needed | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-156212.md) |
+| 2026-12-21 | CVE-2026-156196 | TOTOLINK A720R router lets anyone upload and run a program, no login needed | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-156196.md) |
+| 2026-12-21 | CVE-2026-155983 | TRENDnet TEW-921DAP access point lets anyone use its guest-portal user function without logging in | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-155983.md) |
+| 2026-12-21 | CVE-2026-155980 | TRENDnet TEW-921DAP access point runs commands hidden in Wi-Fi mesh setup data | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-155980.md) |
 | 2026-12-20 | CVE-2026-155294 | TOTOLINK X6000R router's login can be bypassed from the network | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-155294.md) |
 | 2026-12-20 | CVE-2026-155217 | Tenda HG9 and HG10 factory-test service runs encrypted commands from the network, no login needed | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-155217.md) |
 | 2026-12-20 | CVE-2026-155178 | DrayTek Vigor2960 memory overflow in the guest-list export file name | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-155178.md) |
