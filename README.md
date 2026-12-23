@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**141 rules** and **85 advisories**, newest first.
+**144 rules** and **87 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-23 | CVE-2026-157272 | CMSSW ECAL CondDB web app runs commands hidden in the run number, no login needed | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-157272.md) |
+| 2026-12-23 | CVE-2026-156912 | Edimax BR-6428nS router accepts a replacement settings file, no login needed by default | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-156912.md) |
+| 2026-12-23 | CVE-2026-156255 | Linksys Velop LN11 container page accepts a name that points outside its folder | Sigma, Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-156255.md) |
+| 2026-12-23 | CVE-2026-145459 | Apple iOS and iPadOS can run an attacker's code while making a backup; used in targeted attacks | Advisory | CVSS 3.1: 7.0 High | advisory | [advisory](advisories/cve-2026-145459.md) |
+| 2026-12-23 | CVE-2026-138442 | ServiceNow AI Platform lets anyone run code, no login needed; exploited before the fix | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-138442.md) |
 | 2026-12-22 | CVE-2026-156833 | D-Link DIR-882 router's remote-management client overflows memory through one long UDP message | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-156833.md) |
 | 2026-12-22 | CVE-2026-156584 | TOTOLINK A3700R router writes past its memory when it removes colons from a MAC address | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-156584.md) |
 | 2026-12-22 | CVE-2026-156256 | Linksys Velop routers run commands sent over Bluetooth, no pairing or login needed | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-156256.md) |
