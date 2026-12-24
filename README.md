@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**144 rules** and **87 advisories**, newest first.
+**146 rules** and **90 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-24 | CVE-2026-158534 | TOTOLINK N350RT router overflows memory through a long time-server list | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-158534.md) |
+| 2026-12-24 | CVE-2026-156442 | Quantum CatDV Server accepts database commands from logged-in users; used in an attack | Advisory | CVSS 3.1: 8.1 High | advisory | [advisory](advisories/cve-2026-156442.md) |
+| 2026-12-24 | CVE-2026-156441 | Quantum CatDV Server lets anyone create an administrator account; used in an attack | Advisory | CVSS 3.1: 9.1 Critical | advisory | [advisory](advisories/cve-2026-156441.md) |
+| 2026-12-24 | CVE-2026-144980 | Movable Type Data API reveals hidden information, no login needed; being attacked | Advisory | CVSS 3.1: not yet scored | advisory | [advisory](advisories/cve-2026-144980.md) |
+| 2026-12-24 | CVE-2026-125615 | Movable Type installation wizard runs an attacker's commands, no login needed | Sigma, Suricata | CVSS 3.1: not yet scored | experimental | [card](cards/cve-2026-125615.md) |
 | 2026-12-23 | CVE-2026-157272 | CMSSW ECAL CondDB web app runs commands hidden in the run number, no login needed | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-157272.md) |
 | 2026-12-23 | CVE-2026-156912 | Edimax BR-6428nS router accepts a replacement settings file, no login needed by default | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-156912.md) |
 | 2026-12-23 | CVE-2026-156255 | Linksys Velop LN11 container page accepts a name that points outside its folder | Sigma, Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-156255.md) |
