@@ -13,10 +13,14 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**146 rules** and **90 advisories**, newest first.
+**149 rules** and **91 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-25 | CVE-2026-159564 | Argo CD runs commands through a Helm release name | Sigma | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-159564.md) |
+| 2026-12-25 | CVE-2026-159443 | facileManager runs database commands hidden in form field names, no login needed | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-159443.md) |
+| 2026-12-25 | CVE-2026-128955 | Dell System Update can be made to run an attacker's code, no login needed | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-128955.md) |
+| 2026-12-25 | CVE-2020-37295 | node-git-lib runs commands hidden in a file name | Sigma | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2020-37295.md) |
 | 2026-12-24 | CVE-2026-158534 | TOTOLINK N350RT router overflows memory through a long time-server list | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-158534.md) |
 | 2026-12-24 | CVE-2026-156442 | Quantum CatDV Server accepts database commands from logged-in users; used in an attack | Advisory | CVSS 3.1: 8.1 High | advisory | [advisory](advisories/cve-2026-156442.md) |
 | 2026-12-24 | CVE-2026-156441 | Quantum CatDV Server lets anyone create an administrator account; used in an attack | Advisory | CVSS 3.1: 9.1 Critical | advisory | [advisory](advisories/cve-2026-156441.md) |
