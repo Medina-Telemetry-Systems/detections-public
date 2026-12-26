@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**149 rules** and **91 advisories**, newest first.
+**152 rules** and **93 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-26 | CVE-2026-160131 | libreoffice-convert (npm) runs commands hidden in the output folder or format | Sigma | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-160131.md) |
+| 2026-12-26 | CVE-2026-160086 | authentik lets crafted paths skip the login check behind nginx | Sigma, Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-160086.md) |
+| 2026-12-26 | CVE-2026-150062 | Haivision StreamHub accepts forged administrator tokens, no login needed | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-150062.md) |
+| 2026-12-26 | CVE-2026-108172 | Docusnap Server runs programs named in an uploaded snapshot | Suricata | CVSS 3.1: 9.6 Critical | experimental | [card](cards/cve-2026-108172.md) |
+| 2026-12-26 | CVE-2026-105084 | translate5 left an old background-job address open without a login | Advisory | CVSS 3.1: 9.1 Critical | advisory | [advisory](advisories/cve-2026-105084.md) |
 | 2026-12-25 | CVE-2026-159564 | Argo CD runs commands through a Helm release name | Sigma | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-159564.md) |
 | 2026-12-25 | CVE-2026-159443 | facileManager runs database commands hidden in form field names, no login needed | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-159443.md) |
 | 2026-12-25 | CVE-2026-128955 | Dell System Update can be made to run an attacker's code, no login needed | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-128955.md) |
