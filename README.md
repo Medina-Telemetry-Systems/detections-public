@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**157 rules** and **93 advisories**, newest first.
+**159 rules** and **96 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-28 | CVE-2026-160657 | Papercut SMTP lets anyone set a program to run | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-160657.md) |
+| 2026-12-28 | CVE-2026-160603 | Mercury MAX1500G router runs an attacker's commands | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-160603.md) |
+| 2026-12-28 | CVE-2026-155261 | Rocket TE Web can be used as a tunnel into the internal network | Advisory | CVSS 3.1: 7.2 High | advisory | [advisory](advisories/cve-2026-155261.md) |
+| 2026-12-28 | CVE-2026-152654 | SonicWall SMA 1000 management API works without a login | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-152654.md) |
+| 2026-12-28 | CVE-2026-139968 | Movable Type runs Perl code hidden in a list filter, no login needed | Sigma, Suricata | CVSS 3.1: not yet scored | experimental | [card](cards/cve-2026-139968.md) |
 | 2026-12-27 | CVE-2026-160235 | Ycode's site builder skips its login check with one database setting | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-160235.md) |
 | 2026-12-27 | CVE-2026-160227 | CodeFever lets attackers guess the password reset code | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-160227.md) |
 | 2026-12-27 | CVE-2026-160222 | Kotori runs Python code placed in a date field, no login needed | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-160222.md) |
