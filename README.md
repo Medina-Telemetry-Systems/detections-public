@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**152 rules** and **93 advisories**, newest first.
+**157 rules** and **93 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-27 | CVE-2026-160235 | Ycode's site builder skips its login check with one database setting | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-160235.md) |
+| 2026-12-27 | CVE-2026-160227 | CodeFever lets attackers guess the password reset code | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-160227.md) |
+| 2026-12-27 | CVE-2026-160222 | Kotori runs Python code placed in a date field, no login needed | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-160222.md) |
+| 2026-12-27 | CVE-2026-160205 | dots.ocr's batch demo runs any visitor's Python code | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-160205.md) |
+| 2026-12-27 | CVE-2026-160190 | Apinizer API Gateway's management addresses don't ask for a login | Sigma, Suricata | CVSS 3.1: 9.4 Critical | experimental | [card](cards/cve-2026-160190.md) |
 | 2026-12-26 | CVE-2026-160131 | libreoffice-convert (npm) runs commands hidden in the output folder or format | Sigma | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-160131.md) |
 | 2026-12-26 | CVE-2026-160086 | authentik lets crafted paths skip the login check behind nginx | Sigma, Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2026-160086.md) |
 | 2026-12-26 | CVE-2026-150062 | Haivision StreamHub accepts forged administrator tokens, no login needed | Advisory | CVSS 3.1: 9.8 Critical | advisory | [advisory](advisories/cve-2026-150062.md) |
