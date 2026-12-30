@@ -13,10 +13,20 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**159 rules** and **96 advisories**, newest first.
+**167 rules** and **98 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2026-12-30 | CVE-2026-52728 | GLPI GenericObject plugin writes an object type's name into PHP code | Suricata, YARA | CVSS 3.1: 7.2 High | experimental | [card](cards/cve-2026-52728.md) |
+| 2026-12-30 | CVE-2026-162121 | Mercury MAC1200R router runs any text sent to port 443 | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-162121.md) |
+| 2026-12-30 | CVE-2026-161211 | Nu Html Checker runs commands from a schema the visitor supplies | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-161211.md) |
+| 2026-12-30 | CVE-2026-149358 | CAREL boss supervisors have a built-in admin account with predictable credentials | Advisory | CVSS 3.1: not yet scored | advisory | [advisory](advisories/cve-2026-149358.md) |
+| 2026-12-30 | CVE-2020-15175 | GLPI lets anyone delete the file that protects its private folder | Sigma, Suricata | CVSS 3.1: 9.1 Critical | experimental | [card](cards/cve-2020-15175.md) |
+| 2026-12-29 | CVE-2026-161356 | TimeTracker logs people in without a password in SAML mode | Sigma | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-161356.md) |
+| 2026-12-29 | CVE-2026-160873 | PCLink lets an attacker approve their own device | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-160873.md) |
+| 2026-12-29 | CVE-2026-160872 | Little Backup Box runs commands hidden in a web address | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-160872.md) |
+| 2026-12-29 | CVE-2026-160777 | HaloPSA trusts a stranger's ticket as a Slack import (Halo2Shell) | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-160777.md) |
+| 2026-12-29 | CVE-2026-156984 | Velociraptor's debug log page can run an attacker's script | Advisory | CVSS 3.1: 9.6 Critical | advisory | [advisory](advisories/cve-2026-156984.md) |
 | 2026-12-28 | CVE-2026-160657 | Papercut SMTP lets anyone set a program to run | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-160657.md) |
 | 2026-12-28 | CVE-2026-160603 | Mercury MAX1500G router runs an attacker's commands | Advisory | CVSS 3.1: 10.0 Critical | advisory | [advisory](advisories/cve-2026-160603.md) |
 | 2026-12-28 | CVE-2026-155261 | Rocket TE Web can be used as a tunnel into the internal network | Advisory | CVSS 3.1: 7.2 High | advisory | [advisory](advisories/cve-2026-155261.md) |
