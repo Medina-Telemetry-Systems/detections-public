@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**168 rules** and **102 advisories**, newest first.
+**173 rules** and **102 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2027-01-01 | CVE-2026-163473 | Stormkit lets anyone replace its GitHub connection | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-163473.md) |
+| 2027-01-01 | CVE-2026-163465 | Guaardvark lets anyone redirect its AI plugins | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-163465.md) |
+| 2027-01-01 | CVE-2026-163464 | Guaardvark lets anyone start its AI coding agents | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-163464.md) |
+| 2027-01-01 | CVE-2026-162960 | Linksys RE6700 runs commands hidden in its ping test | Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-162960.md) |
+| 2027-01-01 | CVE-2026-162950 | Tenda AC15 buffer overflow through an oversized Wi-Fi cipher name | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-162950.md) |
 | 2026-12-31 | CVE-2026-160619 | PaperCut MF runs code hidden in a planted file | Sigma | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-160619.md) |
 | 2026-12-31 | CVE-2026-160616 | PaperCut lets ordinary users change restricted settings | Advisory | CVSS 3.1: 6.5 Medium | advisory | [advisory](advisories/cve-2026-160616.md) |
 | 2026-12-31 | CVE-2026-149566 | VMware vCenter runs commands through its e-mail feature | Advisory | CVSS 3.1: 7.2 High | advisory | [advisory](advisories/cve-2026-149566.md) |
