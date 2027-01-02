@@ -13,10 +13,15 @@ for a reliable rule, we publish an advisory instead of guessing.
 ## Index
 
 <!-- feed:start -->
-**173 rules** and **102 advisories**, newest first.
+**178 rules** and **102 advisories**, newest first.
 
 | Date | CVE or actor | Issue | Type | Severity | Status | Details |
 |:--|:--|:--|:--|:--|:--|:--|
+| 2027-01-02 | CVE-2027-26756 | Jellyfin MonWUI plugin lets anyone read server files and steal admin access | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2027-26756.md) |
+| 2027-01-02 | CVE-2027-26730 | Cozy-Nest lets anyone read or delete files on the server | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2027-26730.md) |
+| 2027-01-02 | CVE-2026-163973 | Data-Analysis-Agent lets anyone add a tool server that runs commands | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-163973.md) |
+| 2027-01-02 | CVE-2026-163802 | D-Link DCS-932L camera runs commands hidden in a time setting | Sigma, Suricata | CVSS 3.1: 10.0 Critical | experimental | [card](cards/cve-2026-163802.md) |
+| 2027-01-02 | CVE-2026-163799 | D-Link DAP-1360 has a hidden command shell in its web page | Suricata | CVSS 3.1: 9.9 Critical | experimental | [card](cards/cve-2026-163799.md) |
 | 2027-01-01 | CVE-2026-163473 | Stormkit lets anyone replace its GitHub connection | Sigma, Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-163473.md) |
 | 2027-01-01 | CVE-2026-163465 | Guaardvark lets anyone redirect its AI plugins | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-163465.md) |
 | 2027-01-01 | CVE-2026-163464 | Guaardvark lets anyone start its AI coding agents | Suricata | CVSS 3.1: 9.8 Critical | experimental | [card](cards/cve-2026-163464.md) |
